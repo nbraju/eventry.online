@@ -1,7 +1,7 @@
 {
   "meta": {
-    "vendorCount": 643,
-    "builtAt": "2026-12-02T17:39:41.041Z"
+    "vendorCount": 645,
+    "builtAt": "2026-12-03T21:38:56.998Z"
   },
   "pages": {
     "https://eventry.online/hyderabad/wedding-photographers/": {
@@ -12,8 +12,8 @@
     },
     "https://eventry.online/hyderabad/tent-houses/": {
       "rel": "hyderabad/tent-houses/index.html",
-      "hash": "4baa6e97b2e94ad2dc6a06bffbdf606b49290584",
-      "lastmod": "2026-10-13",
+      "hash": "1b2877388bbf48282aabc2c05cb827d5362d2e38",
+      "lastmod": "2026-12-03",
       "indexable": true
     },
     "https://eventry.online/hyderabad/wedding-caterers/": {
@@ -54,8 +54,8 @@
     },
     "https://eventry.online/hyderabad/wedding-vendors/": {
       "rel": "hyderabad/wedding-vendors/index.html",
-      "hash": "6471e6a1c46841d080eab42d879946a4aab3c485",
-      "lastmod": "2026-10-13",
+      "hash": "c4d03eefac1b30897b2a4a015934e0f7a924a315",
+      "lastmod": "2026-12-03",
       "indexable": true
     },
     "https://eventry.online/visakhapatnam/wedding-photographers/": {
@@ -834,8 +834,8 @@
     },
     "https://eventry.online/hyderabad/": {
       "rel": "hyderabad/index.html",
-      "hash": "320a975addeab51248a075c60f6868e71dec2ab8",
-      "lastmod": "2026-10-13",
+      "hash": "5f71c1e02b0713b3fcb2dcb1bc89cf065a3f0db8",
+      "lastmod": "2026-12-03",
       "indexable": true
     },
     "https://eventry.online/visakhapatnam/": {
@@ -996,8 +996,8 @@
     },
     "https://eventry.online/locations/": {
       "rel": "locations/index.html",
-      "hash": "0a7fc96af498d37fdbe0ef75c15acccd8664fc68",
-      "lastmod": "2026-10-13",
+      "hash": "283a1e52976a9c9c092587a4e49efbaf075c8d15",
+      "lastmod": "2026-12-03",
       "indexable": true
     }
   }
